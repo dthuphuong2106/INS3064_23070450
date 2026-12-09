@@ -36,3 +36,7 @@
 
 ## 5. Notes
 This is a basic MVC implementation based on the contact fields discussed for this project. Compare it with the original Homework 10 requirements and source code before submission to ensure that every previously required feature is preserved.
+
+## Demo Video
+
+https://youtu.be/U0S-Zf8s78Q?si=XnuRxCAnXfXET_cp
