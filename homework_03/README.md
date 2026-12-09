@@ -17,7 +17,7 @@ Build a three-page PHP application that validates registration data, collects su
 
 1. Start Apache in XAMPP.
 2. Open `http://localhost/INS3064/session_03/register.php`
-3. Replace `INS3064_23070450` in the URL if your local repository folder has a different name.
+
 
 ## What I Built
 
