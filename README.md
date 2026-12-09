@@ -11,8 +11,8 @@
 
 | Week | Assignment | Code | Video |
 |---|---|---|---|
-| 01 | Exercise 01 | TBD | TBD |
-| 01 | Homework 01 — Personal Portfolio | [Code](week-01/homework/) | TBD |
+| 01 | Exercise 01 
+ Homework 01 — Personal Portfolio | [Code](week-01/homework/) | TBD |
 | 02 | Exercise 02 | TBD | TBD |
 | 02 | Homework 02 — Student Grade Calculator | [Code](week-02/homework/) | TBD |
 | 03 | Exercise 03 | TBD | TBD |
