@@ -1,10 +1,10 @@
 
 
-# INS3064 — Duong Thu Phuong (23070450)
+# INS3064 - Duong Thu Phuong (23070450)
 
-- Class: YOUR_CLASS_CODE
+- Class: INS3064
 - GitHub: https://github.com/dthuphuong2106/INS3064_23070450
-- YouTube playlist: YOUTUBE_PLAYLIST_URL
+- YouTube playlist: https://youtube.com/playlist?list=PLFX4ndEbdCM0&si=0DogMUQ6QfsmkgDk
 - Previous repository name: INS3064_23070450
 
 ## Submissions
