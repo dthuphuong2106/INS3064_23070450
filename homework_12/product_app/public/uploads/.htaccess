@@ -1,0 +1,5 @@
+Options -Indexes -ExecCGI
+SetHandler default-handler
+<FilesMatch "^(?![a-f0-9]{32}\.(jpe?g|png|gif)$).+">
+    Require all denied
+</FilesMatch>
