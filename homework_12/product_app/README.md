@@ -49,6 +49,4 @@ Deleting a category can leave products without a category. The foreign key uses 
 4. Use Next to reach page 2. Apply a name and category filter together and check that both stay selected.
 5. Delete a demo category linked to a product and check that the product is still listed as Uncategorized.
 
-## Demo Video
 
-Homework 12 demo: ADD_YOUTUBE_URL_HERE
