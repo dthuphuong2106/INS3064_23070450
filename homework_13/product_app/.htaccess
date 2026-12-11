@@ -1,0 +1,4 @@
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^(?:app|config|sql)(?:/|$) - [F]
