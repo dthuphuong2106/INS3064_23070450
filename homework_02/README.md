@@ -33,4 +33,4 @@ To handle grade boundaries consistently, I checked the minimum score for each gr
 
 ## Demo Video
 
-[Watch the Homework 02 demo](HOMEWORK_02_YOUTUBE_URL)
+[Watch the Homework 02 demo](https://youtu.be/9Bgiyw_NlZc)
