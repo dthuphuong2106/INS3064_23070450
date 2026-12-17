@@ -37,4 +37,4 @@ The summary page needs data from two separate forms. I stored registration and s
 
 ## Demo Video
 
-[Watch the Homework 03 demo](HOMEWORK_03_YOUTUBE_URL)
+[Watch the Homework 03 demo](https://youtu.be/HWMqErdmLSA)
