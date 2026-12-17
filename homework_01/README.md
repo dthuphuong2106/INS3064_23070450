@@ -41,4 +41,4 @@ The education, skills, and interests sections contain repeated items. I stored e
 
 ## Demo Video
 
-[Watch the Homework 01 OBS demo](HOMEWORK_01_YOUTUBE_URL)
+[Watch the Homework 01 OBS demo](https://youtu.be/oDVM5k3I8X0?si=xyvTfl4PKqbg03nA)
